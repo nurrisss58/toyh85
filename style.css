@@ -1,0 +1,21 @@
+body{
+font-family: Arial;
+text-align:center;
+}
+
+#image{
+width:500px;
+height:300px;
+border:2px solid black;
+margin:20px auto;
+display:flex;
+align-items:center;
+justify-content:center;
+background-size:cover;
+background-position:center;
+}
+
+img{
+margin:10px;
+cursor:pointer;
+}
